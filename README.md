@@ -19,3 +19,7 @@ c) Multi Level Perceptron (MLP): The Multilayer Perceptron (MLP) procedure produ
 d) K-Nearest Neighbour (KNN) : a non-parametric, supervised learning classifier, which uses proximity to make classifications or predictions about the grouping of an individual data point.
 e) Logistic Regression: supervised machine learning algorithm that accomplishes binary classification tasks by predicting the probability of an outcome, event, or observation. 
 f) Random Forest: Random forests or random decision forests is an ensemble learning method for classification, regression and other tasks that operates by constructing a multitude of decision trees at training time.
+
+---
+
+Built by **[Pranav H](https://pranav-nexus.github.io/)** — [Portfolio](https://pranav-nexus.github.io/)
